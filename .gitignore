@@ -1,0 +1,21 @@
+# Bỏ môi trường ảo
+venv/
+
+# Bỏ các file biên dịch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Bỏ file hệ thống
+.DS_Store
+Thumbs.db
+
+# Nếu bạn dùng VS Code
+.vscode/
+
+# Bỏ file database
+backend/database/database.db
+backend/data
+backend/models
+backend/scalers

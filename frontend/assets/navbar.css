@@ -1,0 +1,59 @@
+.navbar-custom {
+    background-color: #1b263b !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+/* Ô nhập tên công ty */
+.company-input {
+    background-color: #ffffff !important;
+    color: #181819 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 6px 10px;
+    min-width: 180px;
+
+}
+.company-input::placeholder {
+    color: #010306 !important;
+}
+
+.lang-dropdown {
+    min-width: 180px;
+}
+
+/* Dropdown chọn ngôn ngữ */
+.lang-dropdown .Select__control {
+    background-color: #102A43 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    color: #E0E6ED !important;
+}
+.lang-dropdown .Select__menu {
+    background-color: #0D2942 !important;
+    color: white !important;
+}
+.lang-dropdown .Select__single-value {
+    color: #E0E6ED !important;
+}
+
+/* Icon góc phải */
+.navbar-icon {
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+.navbar-icon:hover svg {
+    transform: scale(1.15);
+    color: #FFA500 !important;
+}
+
+/* Avatar nhỏ bên phải */
+.avatar-dropdown .dropdown-toggle::after {
+    display: none !important;
+}
+.avatar-dropdown img {
+    border: 2px solid #FFA500;
+    transition: transform 0.2s;
+}
+.avatar-dropdown img:hover {
+    transform: scale(1.05);
+}
