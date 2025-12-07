@@ -9,8 +9,6 @@ from backend.utils.data_loader import load_rms_data
 
 dash.register_page(__name__, path="/vibration/rms")
 
-PAGE_NAME = "RMS"
-
 # ==============================================================
 # 🎨 GIAO DIỆN
 # ==============================================================

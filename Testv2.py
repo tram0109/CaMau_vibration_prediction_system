@@ -11,11 +11,18 @@ GRAPH_POST  = f"{BASE_URL}/v2/analytics/graph"   # POST body -> fetch data (prob
 # Tag mặc định (Blower H-1781 – Outboard). Có thể truyền qua --tag hoặc ENV NANO_TAG
 TAG_ID = os.getenv("NANO_TAG", "PGASdde8d2bf57124ea4b16b51b231633d0e")
 
-# Auth: ưu tiên token. Nếu không có/401 -> login bằng USER/PASS/ORG (ENV)
-ORG   = os.getenv("NANO_ORG", "PVGas Vietnam")
-USER  = os.getenv("NANO_USER", "")
-PASS  = os.getenv("NANO_PASS", "")
-TOKEN = os.getenv("NANO_TOKEN", "")
+# # Auth: ưu tiên token. Nếu không có/401 -> login bằng USER/PASS/ORG (ENV)
+
+# ORG   = os.getenv("NANO_ORG", "PVGas Vietnam")
+# USER  = os.getenv("NANO_USER", "")
+# PASS  = os.getenv("NANO_PASS", "")
+# TOKEN = os.getenv("NANO_TOKEN", "")
+
+# HARDCODE credentials (sửa sau)
+ORG   = "PVGas Vietnam"
+USER  = "PVGasVietnam"  # ← THAY your_username
+PASS  = "x5ana>n>n.t6p<"  # ← THAY your_password
+TOKEN = ""
 
 # Probe time-range mặc định (ngày)
 PROBE_DAYS = int(os.getenv("NANO_PROBE_DAYS", "14"))
